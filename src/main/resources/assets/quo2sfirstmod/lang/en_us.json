@@ -3,5 +3,9 @@
   "item.quo2sfirstmod.raw_bismuth": "Raw Bismuth",
 
   "block.quo2sfirstmod.bismuth_block": "Block of Bismuth",
-  "block.quo2sfirstmod.bismuth_ore": "Bismuth Ore"
+  "block.quo2sfirstmod.bismuth_ore": "Bismuth Ore",
+  "block.quo2sfirstmod.bismuth_deepslate_ore": "Bismuth Deepslate Ore",
+
+  "creativetab.quo2sfirstmod.bismuth_items": "Bismuth Items",
+  "creativetab.quo2sfirstmod.bismuth_blocks": "Bismuth Blocks"
 }

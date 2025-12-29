@@ -1,6 +1,7 @@
 package com.Quo27464.modone;
 
 import com.Quo27464.modone.block.ModBlocks;
+import com.Quo27464.modone.item.ModCreativeModeTabs;
 import com.Quo27464.modone.item.ModItems;
 import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
@@ -41,7 +42,7 @@ public class ModOne
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
-
+        ModCreativeModeTabs.register(modEventBus);
 
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
